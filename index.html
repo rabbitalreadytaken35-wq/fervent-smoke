@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Training Centres Map</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div id="container" style="display: flex; height: 100vh">
+      <!-- LEFT PANEL -->
+      <div id="sidebar">
+        <div id="filter-controls">
+          <label for="modelSelect"><strong>Filter by Model:</strong></label>
+          <select id="modelSelect">
+            <option value="all">Show All</option>
+          </select>
+        </div>
+
+        <div id="search-controls">
+          <input
+            type="text"
+            id="address"
+            placeholder="Enter address"
+            style="width: 60%; padding: 6px"
+          />
+          <button onclick="searchAddress()">Search</button>
+        </div>
+
+        <div id="results"></div>
+      </div>
+
+      <!-- RIGHT PANEL (MAP) -->
+      <div id="map"></div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module" src="indextemp.js"></script>
+  </body>
+</html>
